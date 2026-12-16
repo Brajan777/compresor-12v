@@ -1,0 +1,52 @@
+/* ==========================================================================
+   D.WORLD DW-H0216 — Industrial Automotive Design Tokens
+   ========================================================================== */
+
+:root {
+  /* Core Surfaces (Matte Asphalt & Brushed Gunmetal) */
+  --bg-asphalt: #0c0e12;
+  --bg-steel: #141820;
+  --bg-gunmetal: #1c222d;
+  --bg-card-hover: #232a38;
+  --bg-elevated: #262e3d;
+
+  /* Borders & Hairlines */
+  --border-steel: #2c3545;
+  --border-steel-strong: #3d495e;
+
+  /* Industrial Accents */
+  --accent-amber: #f5b800;
+  --accent-amber-hover: #ffd028;
+  --accent-amber-dim: rgba(245, 184, 0, 0.14);
+  --accent-red: #e11d48;
+  --accent-red-dim: rgba(225, 29, 72, 0.15);
+  --accent-green: #22c55e;
+  --accent-green-hover: #16a34a;
+  --accent-green-dim: rgba(34, 197, 94, 0.14);
+
+  /* Typography Colors */
+  --text-primary: #f4f6f8;
+  --text-secondary: #9ca3af;
+  --text-muted: #6b7280;
+  --text-on-amber: #0c0e12;
+
+  /* Font Families */
+  --font-display: 'Barlow Condensed', 'Chakra Petch', sans-serif;
+  --font-ui: 'Inter', system-ui, -apple-system, sans-serif;
+
+  /* Machined Corner Radii */
+  --radius-control: 6px;
+  --radius-card: 10px;
+  --radius-card-lg: 12px;
+
+  /* Metallic Depth & Shadows */
+  --shadow-card: 0 10px 28px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  --shadow-elevated: 0 20px 44px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  --shadow-amber-glow: 0 8px 24px rgba(245, 184, 0, 0.24);
+
+  /* Layout & Transitions */
+  --container-max: 1280px;
+  --ease-machined: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 160ms var(--ease-machined);
+  --transition-base: 240ms var(--ease-machined);
+}
