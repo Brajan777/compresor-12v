@@ -4,7 +4,7 @@
  */
 
 const WA_PHONE = '50200000000';
-const DEFAULT_BUNDLE = '1 Compresor DW-H0216 — Q249';
+const DEFAULT_BUNDLE = '1 Compresor DW-H0216 — Q179';
 
 document.addEventListener('DOMContentLoaded', () => {
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
