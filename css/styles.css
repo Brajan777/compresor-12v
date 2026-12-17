@@ -740,6 +740,112 @@ ol {
   color: var(--text-primary);
 }
 
+/* 8b. Real-Life Usage Video Section (motor.mp4) */
+.usage-section {
+  background-color: var(--bg-steel);
+  padding: 68px 0;
+  border-bottom: 1px solid var(--border-steel);
+}
+
+.usage-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  gap: 36px;
+  align-items: center;
+}
+
+.usage-video-card {
+  background-color: var(--bg-gunmetal);
+  border: 1px solid var(--border-steel);
+  border-top: 3px solid var(--accent-amber);
+  border-radius: var(--radius-card-lg);
+  padding: 14px;
+  box-shadow: var(--shadow-elevated);
+}
+
+.usage-video-stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  background-color: #000000;
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  border: 1px solid var(--border-steel);
+}
+
+.usage-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.usage-content {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.usage-lead {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+.usage-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.usage-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 14px 16px;
+  background-color: var(--bg-gunmetal);
+  border: 1px solid var(--border-steel);
+  border-radius: var(--radius-card);
+}
+
+.usage-step-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  border-radius: 6px;
+  background-color: var(--accent-amber);
+  color: var(--text-on-amber);
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 800;
+}
+
+.usage-step strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.12rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--text-primary);
+}
+
+.usage-step span:not(.usage-step-num) {
+  display: block;
+  margin-top: 2px;
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+  line-height: 1.4;
+}
+
+.usage-cta {
+  padding-top: 4px;
+}
+
 /* 9. Blueprint & Specs Section (#especificaciones) */
 .blueprint-section {
   background-color: var(--bg-asphalt);
@@ -1928,6 +2034,7 @@ ol {
 /* 17. Responsive Breakpoints */
 @media (max-width: 1024px) {
   .hero-grid,
+  .usage-grid,
   .blueprint-grid,
   .checkout-grid,
   .upsell-banner {
