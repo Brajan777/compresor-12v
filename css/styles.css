@@ -1380,6 +1380,85 @@ ol {
   color: var(--text-primary);
 }
 
+/* 11c. FAQ Accordion Section */
+.faq-section {
+  background-color: var(--bg-asphalt);
+  padding: 56px 0;
+  border-bottom: 1px solid var(--border-steel);
+}
+
+.faq-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  align-items: start;
+}
+
+.faq-item {
+  background-color: var(--bg-gunmetal);
+  border: 1px solid var(--border-steel);
+  border-radius: var(--radius-card);
+  padding: 18px 20px;
+  transition: border-color var(--transition-fast);
+}
+
+.faq-item[open] {
+  border-color: var(--accent-amber);
+}
+
+.faq-item summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--text-primary);
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary::after {
+  content: '+';
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  flex-shrink: 0;
+  border-radius: 6px;
+  background-color: var(--bg-asphalt);
+  border: 1px solid var(--border-steel);
+  color: var(--accent-amber);
+  font-family: var(--font-ui);
+  font-size: 1.1rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.faq-item[open] summary::after {
+  content: '−';
+  background-color: var(--accent-amber);
+  border-color: var(--accent-amber);
+  color: var(--text-on-amber);
+}
+
+.faq-item p {
+  margin: 12px 0 0;
+  padding-top: 12px;
+  border-top: 1px solid var(--border-steel);
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
 /* 12. Direct On-Page Checkout Section (Industrial Checkout Console) */
 .checkout-section {
   background-color: var(--bg-steel);
@@ -1897,7 +1976,8 @@ ol {
   .bundle-grid,
   .form-grid,
   .includes-list,
-  .kit-grid {
+  .kit-grid,
+  .faq-grid {
     grid-template-columns: 1fr;
   }
 

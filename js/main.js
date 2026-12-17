@@ -383,14 +383,25 @@ function initOrderForms() {
   const checkoutTotal = document.getElementById('checkoutTotal');
   const bundleCards = Array.from(document.querySelectorAll('.bundle-card'));
 
+  const orderBundleSelect = document.getElementById('orderBundle');
+
   if (bundleCards.length && inlineBundleInput) {
     bundleCards.forEach((card) => {
       card.addEventListener('click', () => {
         bundleCards.forEach((c) => c.classList.remove('is-active'));
         card.classList.add('is-active');
-        inlineBundleInput.value = card.dataset.bundle || '';
+        const selectedBundle = card.dataset.bundle || '';
+        inlineBundleInput.value = selectedBundle;
         if (checkoutTotal && card.dataset.price) {
           checkoutTotal.textContent = card.dataset.price;
+        }
+        if (orderBundleSelect && selectedBundle) {
+          const matchingOption = Array.from(orderBundleSelect.options).find((opt) =>
+            opt.value.includes(selectedBundle.split('—')[0].trim())
+          );
+          if (matchingOption) {
+            orderBundleSelect.value = matchingOption.value;
+          }
         }
       });
     });
