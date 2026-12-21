@@ -15,54 +15,48 @@
 
 ---
 
-### Paquete 1: Prueba / Vitrina (3 a 5 unidades)
-*Ideal para aceiteras, lubricentros y llanteras que quieren validar rotación sin comprometer flujo de caja.*
+### Modalidad 1 (Solo Mes 1): Arranque Protegido — 3 unidades (Q480)
+*Exclusivo para el **primer mes** de la tienda: valida rotación real en mostrador sin riesgo de quedarse con inventario dormido.*
 
 | Concepto | Detalle |
 | :--- | :--- |
-| **Volumen** | 3 a 5 unidades (D.WORLD DW-H0216 en caja completa) |
-| **Costo Mayorista Unitario** | **Q160 / ud** *(inversión inicial desde Q480 por 3 uds)* |
+| **Volumen Mes 1** | 3 unidades (D.WORLD DW-H0216 en caja completa) |
+| **Costo Mayorista Unitario** | **Q160 / ud** *(inversión total Q480 contra entrega)* |
 | **PVP Sugerido en Mostrador** | Q225 – Q249 |
-| **Margen Estimado por Unidad** | **Q65 – Q89 / ud** (`28.9% – 35.7%` sobre PVP; tu ganancia bruta: Q52/ud) |
+| **Margen Estimado para la Tienda** | **Q65 – Q89 / ud** (`28.9% – 35.7%` sobre PVP; tu ganancia bruta: Q52/ud) |
+| **Protección Exclusiva Mes 1** | **Garantía de Recompra 100% a 30 días:** si en el primer mes alguna unidad (sellada y en buen estado) no se vende, se devuelve el 100% de lo pagado por esas unidades |
 | **Material POP Incluido** | 1 hablador de mostrador / ficha técnica plastificada + código QR con video demostrativo de uso real |
-| **Garantía y Cero Riesgo** | 30 días de **cambio directo** por defecto de fábrica (reposición ágil sin trámites largos para el dueño) |
-| **Entrega** | Ciudad de Guatemala: entrega directa / contra entrega. Interior: envío por Guatex / Cargo Expreso (`[CONDICION_ENVIO_3U]`) |
+| **Garantía de Producto** | 30 días de **cambio directo** por defecto de fábrica |
+| **Entrega** | Ciudad de Guatemala: entrega directa / contra entrega. Interior: envío por Guatex / Cargo Expreso |
 
-**Argumento de cierre:** *"No es un inventario pesado: son 3 cajitas en mostrador mientras el cliente espera su cambio de aceite. Con que venda 1 a la semana, en menos de un mes recuperó el capital y ya vio la ganancia."*
+**Argumento de cierre:** *"En este primer mes pruebas con apenas 3 cajitas (Q480) y con recompra garantizada a 30 días si no se mueven. Así validas que el producto sí se vende en tu mostrador; ya en el segundo mes repones con total seguridad y ganancias comprobadas."*
 
 ---
 
-### Paquete 2: Distribuidor / Volumen (6 a 12+ unidades)
-*Ideal para autocentros, llanteras con alto tráfico, cadenas de lubricentros y distribuidores departamentales.*
+### Modalidad 2 (Mes 2 en adelante): Reposición y Escala con Bono en Producto
+*A partir del **segundo mes**, con rotación ya comprobada en la tienda (sin recompra), mantienes el precio base de Q160/ud y premias el volumen con bono en mercadería.*
 
 | Concepto | Detalle |
 | :--- | :--- |
-| **Volumen** | 6 a 12+ unidades |
-| **Costo Mayorista Unitario** | **Q149 / ud** *(6–11 uds)* / **Q139 / ud** *(12+ uds)* |
+| **Esquema A (5 + 1 al 50%)** | Pagas 5 uds a Q160 (Q800) + la 6.ª a **Q80** → total **Q880 por 6 uds** (tu costo: Q648; tu ganancia: **Q232**) |
+| **Esquema B (6 + 1 gratis)** | Pagas 6 uds a Q160 (Q960) + **1 unidad gratis** → total **Q960 por 7 uds** (tu costo: Q756; tu ganancia: **Q204**) |
 | **PVP Sugerido en Mostrador** | Q225 – Q249 |
-| **Margen Estimado por Unidad** | **Q76 – Q110 / ud** (`33.8% – 44.2%` sobre PVP; tu ganancia bruta: Q31–Q41/ud) |
-| **Material POP Incluido** | 2 habladores de vitrina/caja + stickers de garantía + video vertical listo para estados de WhatsApp/redes de la tienda |
+| **Beneficio para la Tienda** | Aumenta su ganancia promedio por unidad sin que tu precio de lista baje de Q160 |
+| **Material POP Incluido** | 2 habladores de vitrina/caja + stickers de garantía + video vertical para estados de WhatsApp |
 | **Garantía** | 30 días de cambio directo por defecto de fábrica |
-| **Logística Guate / Interior** | Ciudad de Guatemala: entrega programada sin costo adicional (`[MINIMO_ENVIO_GRATIS_GUATE]`). Interior: despacho mismo día por transporte/paquetería (`[CONDICION_ENVIO_INTERIOR]`) |
 
-**Argumento de cierre:** *"Aquí ya amarra el mejor costo por unidad para competir fuerte en su zona y mantener un margen sano en mostrador, con reposición rápida cuando se le mueva el lote."*
+**Argumento de cierre:** *"Como en el mes 1 ya viste que sí rota en tu caja, en tus reposiciones del mes 2 en adelante te llevas bono en producto para ampliar tu ganancia manteniendo el mismo precio de mostrador."*
 
 ---
 
-### Paquete 3: Piloto en Consignación Selectiva *(Solo Tier A — Ciudad de Guatemala)*
-*Exclusivo para autocentros, llanteras grandes o aceiteras Tier A en Ciudad de Guatemala con vitrina visible, alto flujo de vehículos y buena reputación.*
+### Modalidad 3 (Opcional): Aliado Mostrador sin Stock *(Q0 de inversión)*
+*Para talleres pequeños o escépticos que no quieren manejar cajas en bodega.*
 
 | Concepto | Detalle |
 | :--- | :--- |
-| **Volumen Piloto** | 3 unidades en exhibición (1 abierta/demo si aplica + 2 selladas) |
-| **Inversión Inicial de Tienda** | **Q0** (cero desembolso inicial) |
-| **Precio Base de Liquidación** | **Q168 / ud** vendida *(tu ganancia bruta: Q60/ud)* |
-| **PVP Sugerido en Mostrador** | Q225 – Q249 |
-| **Margen para la Tienda** | **Q57 – Q81 / ud** (`25.3% – 32.5%` sobre PVP) |
-| **Plazo de Evaluación** | 15 días calendario |
-| **Reglas del Piloto** | 1. Liquidación semanal o al venderse las 3 unidades.<br>2. Si en 15 días no rotan, se recogen sin costo ni compromiso.<br>3. Cajas y equipos deben mantenerse en buen estado de exhibición.<br>4. Garantía de 30 días cambio directo cubierta por nosotros. |
-
-**Cuándo ofrecerlo:** No lo ofrezcas de entrada. Úsalo como **llave de cierre** únicamente con negocios Tier A de Guate que dicen *"ahorita no quiero meter plata en inventario nuevo"*.
+| **Inversión Inicial de Tienda** | **Q0** (solo exhiben el hablador POP con QR en caja) |
+| **Comisión por Venta Cerrada** | **Q40 – Q45 fijos** para la tienda por cada cliente que compre |
+| **Operación** | Nosotros entregamos y cobramos al cliente final a PVP Q225; tu ganancia bruta es **Q72/ud** menos envío |
 
 ---
 
@@ -158,10 +152,9 @@
 ### 4. *"No quiero invertir en inventario"*
 **Qué piensa el dueño:** *"Ahorita el efectivo está apretado y no quiero dinero dormido en cajas."*  
 **Respuesta sugerida:**
-- **Opción general (Tier B / Interior):**
-> "Lo entiendo perfectamente, por eso no pedimos mínimos de 20 o 30 cajas. El Paquete Prueba es de apenas 3 unidades (**Q480** en total), justo para que no afecte su flujo y recupere rápido en mostrador."
-- **Opción Tier A en Ciudad de Guatemala (Consignación Selectiva):**
-> "Si le parece, hagamos algo más fácil por estar aquí en la capital y tener buena vitrina: hagamos un **piloto en consignación de 15 días con 3 unidades**. Usted pone Q0 de inversión, los exhibe con nuestro hablador, solo liquida lo que se venda a **Q168** y si en 15 días no se mueven, pasamos a recogerlos sin costo. ¿Le hacemos la prueba?"
+> "Lo entiendo perfectamente, por eso diseñamos el **Arranque Protegido solo para su primer mes**: son apenas 3 unidades (**Q480** en total) con **recompra garantizada al 100% durante los primeros 30 días** si alguna caja sellada no rota. Así valida en su mostrador que el producto sí se vende, y ya en el segundo mes repone con seguridad y ganancias comprobadas."
+- **Si aun así no quiere stock (Aliado sin Stock):**
+> "Si prefiere cero inventario, le dejamos solo el hablador con QR en caja y le pagamos **Q40–Q45 de comisión** por cada venta cerrada que salga de su taller."
 
 ---
 
